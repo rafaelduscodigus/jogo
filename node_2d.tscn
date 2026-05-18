@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dmr3xu6khjyuh"]
+
+[ext_resource type="Script" uid="uid://b5jowq726fn3" path="res://personagem.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://du7a1g3g0fspi" path="res://pp-removebg-preview.png" id="2_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=1180987661]
+
+[node name="fundo" type="ColorRect" parent="." unique_id=1064979076]
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="personagem" type="CharacterBody2D" parent="." unique_id=2043181024]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="personagem" unique_id=1450292808]
+position = Vector2(191, 283)
+texture = ExtResource("2_epypp")
